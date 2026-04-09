@@ -1,0 +1,53 @@
+/*  Remove margens padrão do navegador */
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(235, 145, 0)
+    color black ;
+}
+/* cabeçalho do site */ header{
+    background-color: whitesmoke;
+    padding: 20px;
+    text-align: center;
+}
+/* Menu */ 
+nav a{
+    color: red;
+    text-decoration: none;
+    margin:10px;
+}
+/*  Efeito quando passa o mouse */
+nav a:hover{
+    color: brown
+}
+/* Àrea principal */
+main{
+    padding:30px;
+}
+/* Caixa de jogo */.game{
+    background-color: blanchedalmond;
+    padding:30px;
+    margin-bottom:20px;
+    border-radius:20px;
+}
+/* título do jogo */.game h2{
+    color:coral
+}
+/* botão */
+button{
+    background-color: gray
+    border:none;
+    padding: 10px 15px;
+    cursor:pointer; 
+}
+/* efeito no botão */
+button:hover{
+    background-color: chocolate;
+}
+/* Rodapé */
+footer{
+    background-color:whitesmoke;
+    text-align: center;
+    padding: 15px;
+}
+
